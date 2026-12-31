@@ -3,7 +3,7 @@
 const chips = document.querySelectorAll('.chip[data-filter]');
 const items = document.querySelectorAll('.gallery li[data-cat]');
 const count = document.getElementById('result-count');
-const names = { web: 'Web & email design', graphic: 'Graphic design', logos: 'Logos' };
+const names = { web: 'Web & email design', graphic: 'Graphic design', logos: 'Logos', photo: 'Photography' };
 const aliases = { email: 'web', print: 'graphic' }; // older ?cat= links still work
 
 function applyFilter(cat, announce) {

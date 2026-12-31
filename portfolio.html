@@ -16,7 +16,7 @@
     try { var t = localStorage.getItem('jb-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   </script>
   <script src="js/main.js?v=2" defer></script>
-  <script src="js/portfolio.js?v=2" defer></script>
+  <script src="js/portfolio.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -39,7 +39,7 @@
     <section class="page-intro has-glow" aria-labelledby="page-title">
       <p class="eyebrow">Portfolio</p>
       <h1 id="page-title">Selected work</h1>
-      <p class="lede">Web, email, graphic and logo design from three decades of work.</p>
+      <p class="lede">Web, email, graphic and logo design from three decades of work, plus photography.</p>
     </section>
 
     <section class="section" aria-labelledby="case-title">
@@ -66,12 +66,13 @@
         <button class="chip" type="button" data-filter="web" aria-pressed="false">Web &amp; email design</button>
         <button class="chip" type="button" data-filter="graphic" aria-pressed="false">Graphic design</button>
         <button class="chip" type="button" data-filter="logos" aria-pressed="false">Logos</button>
+        <button class="chip" type="button" data-filter="photo" aria-pressed="false">Photography</button>
       </fieldset>
       <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
 
       <!--
         TO ADD A PIECE: put a 650 x 500 image in img/portfolio/, copy an <li> below, and update both
-        file paths, the alt text, the title and the type. data-cat is one of: web, graphic, logos.
+        file paths, the alt text, the title and the type. data-cat is one of: web, graphic, logos, photo.
       -->
       <ul class="gallery" role="list">
         <li class="work" data-cat="web">
@@ -220,6 +221,62 @@
             <span class="work-title">WW Displays</span>
           </a>
           <p class="cat">Logo</p>
+        </li>
+        <li class="work" data-cat="photo">
+          <a class="work-link" href="img/portfolio/photo-sunrise-walk.jpg">
+            <span class="work-thumb"><img src="img/portfolio/photo-sunrise-walk.jpg" alt="A boardwalk with railings and lampposts stretching across calm water toward an orange and purple sunrise." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Sunrise Walk</span>
+          </a>
+          <p class="cat">Photography</p>
+        </li>
+        <li class="work" data-cat="photo">
+          <a class="work-link" href="img/portfolio/photo-memorial-bridge.jpg">
+            <span class="work-thumb"><img src="img/portfolio/photo-memorial-bridge.jpg" alt="A wide river under dramatic clouds, with the low sun glowing on the horizon beyond a long footbridge." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Memorial Bridge</span>
+          </a>
+          <p class="cat">Photography</p>
+        </li>
+        <li class="work" data-cat="photo">
+          <a class="work-link" href="img/portfolio/photo-morning-marina.jpg">
+            <span class="work-thumb"><img src="img/portfolio/photo-morning-marina.jpg" alt="Sailboats docked at a marina under golden morning clouds, with driftwood and shoreline plants in front." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Morning Marina</span>
+          </a>
+          <p class="cat">Photography</p>
+        </li>
+        <li class="work" data-cat="photo">
+          <a class="work-link" href="img/portfolio/photo-dells-mill.jpg">
+            <span class="work-thumb"><img src="img/portfolio/photo-dells-mill.jpg" alt="A tall red wooden mill with a water wheel beside a waterfall, framed by green trees." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Dells Mill</span>
+          </a>
+          <p class="cat">Photography</p>
+        </li>
+        <li class="work" data-cat="photo">
+          <a class="work-link" href="img/portfolio/photo-lightning.jpg">
+            <span class="work-thumb"><img src="img/portfolio/photo-lightning.jpg" alt="A bolt of lightning lighting up purple storm clouds in a deep blue night sky above a dark treeline." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Lightning</span>
+          </a>
+          <p class="cat">Photography</p>
+        </li>
+        <li class="work" data-cat="photo">
+          <a class="work-link" href="img/portfolio/photo-moody-marina.jpg">
+            <span class="work-thumb"><img src="img/portfolio/photo-moody-marina.jpg" alt="A quiet marina at night, with silhouetted trees and a few lights reflected in dark blue water." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Moody Marina</span>
+          </a>
+          <p class="cat">Photography</p>
+        </li>
+        <li class="work" data-cat="photo">
+          <a class="work-link" href="img/portfolio/photo-appleton.jpg">
+            <span class="work-thumb"><img src="img/portfolio/photo-appleton.jpg" alt="An Appleton plaza at night, with the Fox Cities Building for the Arts lit bright blue." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Downtown Appleton</span>
+          </a>
+          <p class="cat">Photography</p>
+        </li>
+        <li class="work" data-cat="photo">
+          <a class="work-link" href="img/portfolio/photo-sheboygan.jpg">
+            <span class="work-thumb"><img src="img/portfolio/photo-sheboygan.jpg" alt="An empty downtown Sheboygan street at twilight, with glowing streetlights, brick buildings and a vivid blue sky." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Downtown Sheboygan</span>
+          </a>
+          <p class="cat">Photography</p>
         </li>
       </ul>
 
