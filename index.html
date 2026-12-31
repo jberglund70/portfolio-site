@@ -9,12 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Changed styles.css or a .js file? Raise its ?v= number on each page so browsers load the new copy. -->
+  <link rel="stylesheet" href="css/styles.css?v=2" />
   <script>
     /* Apply the saved or system theme before first paint (no light flash). Key matches js/main.js. */
     try { var t = localStorage.getItem('jb-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   </script>
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>

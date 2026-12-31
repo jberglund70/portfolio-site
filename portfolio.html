@@ -9,13 +9,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Changed styles.css or a .js file? Raise its ?v= number on each page so browsers load the new copy. -->
+  <link rel="stylesheet" href="css/styles.css?v=2" />
   <script>
     /* Apply the saved or system theme before first paint (no light flash). Key matches js/main.js. */
     try { var t = localStorage.getItem('jb-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   </script>
-  <script src="js/main.js" defer></script>
-  <script src="js/portfolio.js" defer></script>
+  <script src="js/main.js?v=2" defer></script>
+  <script src="js/portfolio.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -223,9 +224,16 @@
       </ul>
 
       <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
-        <form method="dialog"><button class="chip">Close</button></form>
-        <img id="viewer-img" alt="" width="650" height="500">
-        <h3 id="viewer-title"></h3>
+        <div class="viewer-bar">
+          <p id="viewer-count"></p>
+          <button class="chip" id="viewer-close" type="button">Close <span aria-hidden="true">✕</span></button>
+        </div>
+        <div class="viewer-stage">
+          <button class="viewer-arrow viewer-prev" id="viewer-prev" type="button" aria-label="Previous image"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+          <img id="viewer-img" alt="" width="650" height="500">
+          <button class="viewer-arrow viewer-next" id="viewer-next" type="button" aria-label="Next image"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button>
+        </div>
+        <div aria-live="polite"><h3 id="viewer-title"></h3></div>
       </dialog>
     </section>
 
