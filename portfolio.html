@@ -38,7 +38,7 @@
     <section class="page-intro has-glow" aria-labelledby="page-title">
       <p class="eyebrow">Portfolio</p>
       <h1 id="page-title">Selected work</h1>
-      <p class="lede">Web and app design, print, logos, email and photography from three decades of design work.</p>
+      <p class="lede">Web, email, graphic and logo design from three decades of work.</p>
     </section>
 
     <section class="section" aria-labelledby="case-title">
@@ -56,37 +56,177 @@
       </article>
     </section>
 
-    <!-- HIDDEN until the real pieces are ready: delete the word "hidden" below to show this section again. -->
-    <section class="section" aria-labelledby="gallery-title" hidden>
+    <section class="section" aria-labelledby="gallery-title">
       <h2 id="gallery-title">All work</h2>
 
       <fieldset class="filters">
         <legend class="sr-only">Filter by category</legend>
         <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
-        <button class="chip" type="button" data-filter="web" aria-pressed="false">Web &amp; app design</button>
-        <button class="chip" type="button" data-filter="print" aria-pressed="false">Print &amp; packaging</button>
+        <button class="chip" type="button" data-filter="web" aria-pressed="false">Web &amp; email design</button>
+        <button class="chip" type="button" data-filter="graphic" aria-pressed="false">Graphic design</button>
         <button class="chip" type="button" data-filter="logos" aria-pressed="false">Logos</button>
-        <button class="chip" type="button" data-filter="email" aria-pressed="false">Email design</button>
-        <button class="chip" type="button" data-filter="photo" aria-pressed="false">Photography</button>
       </fieldset>
       <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
 
       <!--
-        EACH CARD: swap the .ph placeholder for your image, e.g.
-        <img src="img/portfolio/creekside.jpg" alt="Describe what the piece shows" width="650" height="488" loading="lazy">
-        and replace “[Project name]”. Keep data-cat as one of: web, print, logos, email, photo.
+        TO ADD A PIECE: put a 650 x 500 image in img/portfolio/, copy an <li> below, and update both
+        file paths, the alt text, the title and the type. data-cat is one of: web, graphic, logos.
       -->
       <ul class="gallery" role="list">
-        <li class="work" data-cat="web"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Project name]</h3><p class="cat">Web &amp; app design</p></li>
-        <li class="work" data-cat="web"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Project name]</h3><p class="cat">Web &amp; app design</p></li>
-        <li class="work" data-cat="print"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Project name]</h3><p class="cat">Print &amp; packaging</p></li>
-        <li class="work" data-cat="print"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Project name]</h3><p class="cat">Print &amp; packaging</p></li>
-        <li class="work" data-cat="logos"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Project name]</h3><p class="cat">Logos</p></li>
-        <li class="work" data-cat="logos"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Project name]</h3><p class="cat">Logos</p></li>
-        <li class="work" data-cat="email"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Project name]</h3><p class="cat">Email design</p></li>
-        <li class="work" data-cat="photo"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Photo title]</h3><p class="cat">Photography</p></li>
-        <li class="work" data-cat="photo"><div class="work-thumb"><div class="ph" aria-hidden="true">Image</div></div><h3>[Photo title]</h3><p class="cat">Photography</p></li>
+        <li class="work" data-cat="web">
+          <a class="work-link" href="img/portfolio/web-email-spencer.jpg">
+            <span class="work-thumb"><img src="img/portfolio/web-email-spencer.jpg" alt="Two screens from the Spencer Industries website: a home page with an open menu and orange product photo, and an interior page about medical equipment." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Spencer Industries website</span>
+          </a>
+          <p class="cat">Website design</p>
+        </li>
+        <li class="work" data-cat="web">
+          <a class="work-link" href="img/portfolio/web-email-cli.jpg">
+            <span class="work-thumb"><img src="img/portfolio/web-email-cli.jpg" alt="Two screens from the CLI International website: a home page with a row of colored pencils under the header and six service tiles, and an interior page about campaign analysis." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">CLI International website</span>
+          </a>
+          <p class="cat">Website design</p>
+        </li>
+        <li class="work" data-cat="web">
+          <a class="work-link" href="img/portfolio/web-email-servicebank.jpg">
+            <span class="work-thumb"><img src="img/portfolio/web-email-servicebank.jpg" alt="The Servicebank home page, with options for individuals, groups and organizations, beside a narrow screen of volunteer event search results." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Servicebank website and app</span>
+          </a>
+          <p class="cat">Web and app design</p>
+        </li>
+        <li class="work" data-cat="web">
+          <a class="work-link" href="img/portfolio/web-email-comfort-home.jpg">
+            <span class="work-thumb"><img src="img/portfolio/web-email-comfort-home.jpg" alt="A craft retailer email shown with its Comfort &amp; Home pillow-kit banner and a paint-by-number promo ad." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Comfort &amp; Home email</span>
+          </a>
+          <p class="cat">Email design</p>
+        </li>
+        <li class="work" data-cat="web">
+          <a class="work-link" href="img/portfolio/web-email-spring-sale.jpg">
+            <span class="work-thumb"><img src="img/portfolio/web-email-spring-sale.jpg" alt="A yarn sale email concept: a woman holding a rainbow knit shawl beside the words Spring Fashion Sale, up to 51% off, with yarn and needle offers below." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Spring Fashion Sale email</span>
+          </a>
+          <p class="cat">Email design · Concept</p>
+        </li>
+        <li class="work" data-cat="graphic">
+          <a class="work-link" href="img/portfolio/graphic-heron-there.jpg">
+            <span class="work-thumb"><img src="img/portfolio/graphic-heron-there.jpg" alt="An exhibit card for Heron There, wildlife and landscape photography by Julie Berglund, with a great blue heron stepping out of its photo frame." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Heron There exhibit card</span>
+          </a>
+          <p class="cat">Print design</p>
+        </li>
+        <li class="work" data-cat="graphic">
+          <a class="work-link" href="img/portfolio/graphic-jb-photography.jpg">
+            <span class="work-thumb"><img src="img/portfolio/graphic-jb-photography.jpg" alt="A double-sided business card: a great blue heron on one side, and a strip of six landscape photos with the name J Berglund Photography on the other." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">J Berglund Photography business cards</span>
+          </a>
+          <p class="cat">Print design</p>
+        </li>
+        <li class="work" data-cat="graphic">
+          <a class="work-link" href="img/portfolio/graphic-camp-quest-2011.jpg">
+            <span class="work-thumb"><img src="img/portfolio/graphic-camp-quest-2011.jpg" alt="Camp Quest 2011 pieces for Adventure Science Center: a cover reading Ignite curiosity and inspire discovery, with a child in an orange astronaut suit, and a quick reference guide." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Camp Quest 2011</span>
+          </a>
+          <p class="cat">Print design</p>
+        </li>
+        <li class="work" data-cat="graphic">
+          <a class="work-link" href="img/portfolio/graphic-camp-quest-2009.jpg">
+            <span class="work-thumb"><img src="img/portfolio/graphic-camp-quest-2009.jpg" alt="A purple Camp Quest 2009 cover for Adventure Science Center with photos of a glass pyramid at dusk, a triceratops and a child with a science exhibit." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Camp Quest 2009</span>
+          </a>
+          <p class="cat">Print design</p>
+        </li>
+        <li class="work" data-cat="graphic">
+          <a class="work-link" href="img/portfolio/graphic-creekside.jpg">
+            <span class="work-thumb"><img src="img/portfolio/graphic-creekside.jpg" alt="The Creekside Metal Finishing logo, with flowing lines above the name, and business cards with a brushed-metal band." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Creekside Metal Finishing</span>
+          </a>
+          <p class="cat">Logo and business cards</p>
+        </li>
+        <li class="work" data-cat="graphic">
+          <a class="work-link" href="img/portfolio/graphic-ap-photography.jpg">
+            <span class="work-thumb"><img src="img/portfolio/graphic-ap-photography.jpg" alt="AP Photography and AP Pet Photography logos beside three business cards, one with a black-and-white photo of a tree reflected in water." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">AP Photography</span>
+          </a>
+          <p class="cat">Logos and business cards</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-saving-paws.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-saving-paws.jpg" alt="Saving Paws Animal Rescue logo: a cartoon cat wearing a life ring and a dog holding its rope, above red and blue lettering." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Saving Paws Animal Rescue</span>
+          </a>
+          <p class="cat">Logo</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-greenville.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-greenville.jpg" alt="Greenville Parks, Recreation and Forestry logo: three panels showing a sun and river, a hiker, and trees." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Greenville Parks, Recreation &amp; Forestry</span>
+          </a>
+          <p class="cat">Logo</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-camp-quest.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-camp-quest.jpg" alt="Camp Quest and Science Quest logos in gold lettering, with a standalone letter Q ringed by an orbit." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Camp Quest and Science Quest</span>
+          </a>
+          <p class="cat">Logo family</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-camp-k9.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-camp-k9.jpg" alt="Camp K9 logo: a cartoon dog roasting marshmallows by a tent and campfire, above gold and maroon lettering." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Camp K9</span>
+          </a>
+          <p class="cat">Logo</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-gala-at-the-gardens.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-gala-at-the-gardens.jpg" alt="Gala at the Gardens logo in green and blue lettering with curling leaves and a butterfly on a stem." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Gala at the Gardens</span>
+          </a>
+          <p class="cat">Logo</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-servicebank.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-servicebank.jpg" alt="Servicebank logo: yellow and blue puzzle pieces shaped like people, lettered S and B and joined by a plus sign." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">Servicebank</span>
+          </a>
+          <p class="cat">Logo</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-nahbrs.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-nahbrs.jpg" alt="NAHBRS logo, for Non-Profit Affordable Housing-Based Rental Services: one figure helping another up onto a roofline, with a heart." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">NAHBRS</span>
+          </a>
+          <p class="cat">Logo</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-ap-photography.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-ap-photography.jpg" alt="AP Photography logo and its pet photography version, with a cartoon dog painting the word pet." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">AP Photography</span>
+          </a>
+          <p class="cat">Logo family</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-trafficjamz.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-trafficjamz.jpg" alt="TrafficJamz logo in rounded, three-dimensional gray and blue letters." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">TrafficJamz</span>
+          </a>
+          <p class="cat">Logo</p>
+        </li>
+        <li class="work" data-cat="logos">
+          <a class="work-link" href="img/portfolio/logo-ww-displays.jpg">
+            <span class="work-thumb"><img src="img/portfolio/logo-ww-displays.jpg" alt="WW Displays logo in rounded teal letters." width="650" height="500" loading="lazy"></span>
+            <span class="work-title">WW Displays</span>
+          </a>
+          <p class="cat">Logo</p>
+        </li>
       </ul>
+
+      <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+        <form method="dialog"><button class="chip">Close</button></form>
+        <img id="viewer-img" alt="" width="650" height="500">
+        <h3 id="viewer-title"></h3>
+      </dialog>
     </section>
 
     <section class="contact" aria-labelledby="contact-title">

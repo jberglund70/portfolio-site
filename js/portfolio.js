@@ -3,7 +3,8 @@
 const chips = document.querySelectorAll('.chip[data-filter]');
 const items = document.querySelectorAll('.gallery li[data-cat]');
 const count = document.getElementById('result-count');
-const names = { web: 'Web & app design', print: 'Print & packaging', logos: 'Logos', email: 'Email design', photo: 'Photography' };
+const names = { web: 'Web & email design', graphic: 'Graphic design', logos: 'Logos' };
+const aliases = { email: 'web', print: 'graphic' }; // older ?cat= links still work
 
 function applyFilter(cat, announce) {
   let shown = 0;
@@ -28,5 +29,23 @@ function applyFilter(cat, announce) {
 
 chips.forEach((c) => c.addEventListener('click', () => applyFilter(c.dataset.filter, true)));
 
-const wanted = new URLSearchParams(window.location.search).get('cat');
+const param = new URLSearchParams(window.location.search).get('cat');
+const wanted = aliases[param] || param;
 applyFilter(wanted && names[wanted] ? wanted : 'all', false);
+
+// ── ENLARGED VIEW ────────────────────────────────────────
+// Without JavaScript, each card simply links to its image.
+const viewer = document.getElementById('viewer');
+if (viewer && viewer.showModal) {
+  const big = document.getElementById('viewer-img');
+  const title = document.getElementById('viewer-title');
+  document.querySelectorAll('.work-link').forEach((link) => link.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let "open in new tab" work
+    e.preventDefault();
+    big.src = link.href;
+    big.alt = link.querySelector('img').alt;
+    title.textContent = link.querySelector('.work-title').textContent;
+    viewer.showModal();
+  }));
+  viewer.addEventListener('click', (e) => { if (e.target === viewer) viewer.close(); });
+}
