@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AccessLens scans your product for accessibility issues before they reach the people who matter most — automatically, continuously, and across your entire team." />
+  <title>AccessLens — See what your users see. All of them.</title>
+  <meta name="claude:search" content="Marketing landing page prototype for AccessLens, a fictional accessibility auditing tool. Scroll through a hero with an animated page-scan beam, features, how it works, testimonials and a four-tier pricing table, and toggle light and dark mode. Clean, minimal SaaS look in the style of Linear or Vercel." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    /* Set the saved/system theme before first paint to avoid a light flash. Keep in sync with js/main.js. */
+    try { var t = localStorage.getItem('al-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+
+<body>
+
+  <!-- Skip to main content (keyboard / screen reader) -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ── CONCEPT NOTICE (scrolls away; the nav below stays pinned) ── -->
+  <div class="notice-bar" id="notice-bar" role="region" aria-label="Concept project notice">
+    <strong>Concept project:</strong> AccessLens is a fictional product made for my design portfolio.
+    <a href="about.html">About this project <span aria-hidden="true">→</span></a>
+  </div>
+
+  <!-- ── NAV ──────────────────────────────────────────── -->
+  <header class="site-header" role="banner">
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="container nav-inner">
+
+        <div class="nav-brand">
+          <a href="index.html" class="nav-logo" aria-label="AccessLens home">
+            <div class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="8" cy="8" r="4" stroke="white" stroke-width="1.5"/>
+                <line x1="8" y1="2" x2="8" y2="0" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="8" y1="16" x2="8" y2="14" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="14" y1="8" x2="16" y2="8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="0" y1="8" x2="2" y2="8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            AccessLens
+          </a>
+          <span class="concept-tag">Concept<span class="sr-only"> project: a fictional product</span></span>
+        </div>
+
+        <ul class="nav-links" role="list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#docs">Docs</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <button class="theme-toggle" aria-label="Switch to dark mode" id="theme-toggle">
+            <!-- moon: shown in light mode -->
+            <svg class="icon-moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M13.5 9.5A6 6 0 016.5 2.5a6 6 0 100 11 6 6 0 007-4z"/>
+            </svg>
+            <!-- sun: shown in dark mode -->
+            <svg class="icon-sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <circle cx="8" cy="8" r="3"/>
+              <line x1="8" y1="1" x2="8" y2="3"/>
+              <line x1="8" y1="13" x2="8" y2="15"/>
+              <line x1="1" y1="8" x2="3" y2="8"/>
+              <line x1="13" y1="8" x2="15" y2="8"/>
+              <line x1="3.05" y1="3.05" x2="4.46" y2="4.46"/>
+              <line x1="11.54" y1="11.54" x2="12.95" y2="12.95"/>
+              <line x1="12.95" y1="3.05" x2="11.54" y2="4.46"/>
+              <line x1="4.46" y1="11.54" x2="3.05" y2="12.95"/>
+            </svg>
+          </button>
+          <a href="#" class="btn btn-ghost" aria-label="Sign in to AccessLens">Sign in</a>
+          <a href="#" class="btn btn-primary">Get Started Free</a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+            <line x1="3" y1="7" x2="19" y2="7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="3" y1="11" x2="19" y2="11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="3" y1="15" x2="19" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ── MAIN ─────────────────────────────────────────── -->
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+
+        <div class="hero-copy">
+          <div class="hero-text">
+            <span class="eyebrow" aria-hidden="true">Accessibility auditing</span>
+            <h1 id="hero-heading">
+              See what your users see.
+              <span class="line2">All of them.</span>
+            </h1>
+            <p class="hero-sub">
+              AccessLens scans your product for accessibility issues before they reach the people who matter most — automatically, continuously, and across your entire team.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary btn-lg">Start scanning for free</a>
+            <a href="#how-it-works" class="hero-link" aria-label="See how AccessLens works">
+              See how it works
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M7 2l5 5-5 5M2 7h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Scan animation + floating findings -->
+        <div class="hero-visual">
+          <div class="scan-viewport" role="img" aria-label="Animated illustration of AccessLens scanning a webpage and flagging example issues, such as low text contrast and missing image alt text">
+            <div class="scan-chrome" aria-hidden="true">
+              <div class="dot dot-r"></div>
+              <div class="dot dot-y"></div>
+              <div class="dot dot-g"></div>
+              <div class="scan-url-bar"></div>
+            </div>
+            <div class="scan-body" aria-hidden="true">
+              <div class="wire-block w-40" style="height:18px;margin-bottom:4px;"></div>
+              <div class="wire-block w-90"></div>
+              <div class="wire-block w-70"></div>
+              <div class="wire-block w-55"></div>
+              <div class="wire-row" style="margin-top:8px;">
+                <div class="wire-block h-tall"></div>
+                <div class="wire-block h-tall"></div>
+                <div class="wire-block h-tall"></div>
+              </div>
+              <div class="wire-block w-70" style="margin-top:8px;"></div>
+              <div class="wire-block w-40"></div>
+              <div class="wire-row" style="margin-top:6px;">
+                <div class="wire-block" style="height:28px;border-radius:6px;max-width:90px;"></div>
+                <div class="wire-block" style="height:28px;border-radius:6px;max-width:90px;"></div>
+              </div>
+
+              <div class="scan-beam"></div>
+              <div class="scan-issue warn" aria-hidden="true">!</div>
+              <div class="scan-issue info" aria-hidden="true">i</div>
+              <div class="scan-issue crit" aria-hidden="true">✕</div>
+            </div>
+          </div>
+
+          <div class="issue-card crit" aria-hidden="true">
+            <span class="ic-icon">✕</span>
+            <span>
+              <span class="ic-title">Low text contrast · 2.8:1</span>
+              <span class="ic-meta">Needs 4.5:1 · WCAG 1.4.3 (AA)</span>
+            </span>
+          </div>
+          <div class="issue-card warn" aria-hidden="true">
+            <span class="ic-icon">!</span>
+            <span>
+              <span class="ic-title">Image missing alt text</span>
+              <span class="ic-meta">No text alternative · WCAG 1.1.1 (A)</span>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF BAR -->
+    <section class="proof-bar" aria-label="Statistics and social proof">
+      <div class="container proof-inner">
+
+        <p class="proof-label">Trusted by teams who ship responsibly</p>
+
+        <dl class="proof-stats">
+          <div class="stat-item">
+            <dt class="stat-label">Issues caught</dt>
+            <dd class="stat-num">2.4M+</dd>
+          </div>
+          <div class="stat-item">
+            <dt class="stat-label">Audits run</dt>
+            <dd class="stat-num">8,000+</dd>
+          </div>
+          <div class="stat-item">
+            <dt class="stat-label">Standard</dt>
+            <dd class="stat-num" style="font-size:1.1rem;padding-top:4px;">WCAG 2.1 & 2.2</dd>
+          </div>
+        </dl>
+
+        <div class="proof-logos" aria-label="Companies using AccessLens">
+          <div class="logo-pill">Brindlewick</div>
+          <div class="logo-pill">Quillhaven</div>
+          <div class="logo-pill">Moonbarrow</div>
+          <div class="logo-pill">Copperfen</div>
+          <div class="logo-pill">Hollowmere</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="problem" aria-labelledby="problem-heading">
+      <div class="container problem-inner">
+
+        <div class="problem-copy">
+          <span class="eyebrow">Why it matters</span>
+          <h2 id="problem-heading">Accessibility debt compounds quietly.</h2>
+          <p>
+            Most teams don't skip accessibility on purpose. It slips through because there's no shared tool, no shared language, and no easy way to catch issues in the flow of real work.
+          </p>
+          <p>
+            AccessLens fixes that. One platform for the whole team — so designers catch contrast failures before handoff, developers spot missing ARIA labels before merge, and product managers can actually track progress.
+          </p>
+        </div>
+
+        <div class="problem-visual" role="img" aria-label="Chart showing typical accessibility issue breakdown by severity">
+          <p style="font-size:.8rem;font-weight:600;color:var(--ink);margin-bottom:20px;">Typical issue breakdown at audit</p>
+
+          <div>
+            <div class="debt-bar-label"><span>Critical (WCAG A)</span><span>72%</span></div>
+            <div class="debt-bar-track"><div class="debt-bar-fill crit"></div></div>
+          </div>
+          <div>
+            <div class="debt-bar-label"><span>Moderate (WCAG AA)</span><span>54%</span></div>
+            <div class="debt-bar-track"><div class="debt-bar-fill med"></div></div>
+          </div>
+          <div>
+            <div class="debt-bar-label"><span>Advisory (WCAG AAA)</span><span>31%</span></div>
+            <div class="debt-bar-track"><div class="debt-bar-fill low"></div></div>
+          </div>
+
+          <p class="debt-note">Source: Fictional aggregate data for portfolio demonstration. AccessLens surfaces all three levels across every scan.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features" aria-labelledby="features-heading">
+      <div class="container">
+
+        <header class="section-header">
+          <span class="eyebrow">Built for every role on your team</span>
+          <h2 id="features-heading">One tool. Three perspectives.</h2>
+          <p>Accessibility belongs to everyone on your team. AccessLens gives designers, developers, and PMs the view they each need.</p>
+        </header>
+
+        <div class="features-grid" role="list">
+
+          <!-- Card 1: Designers -->
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="5"/>
+                <path d="M2 11h2M18 11h2M11 2v2M11 18v2"/>
+              </svg>
+            </div>
+            <h3>Catch it in design, not in dev</h3>
+            <p>Run accessibility checks directly on your Figma files. Contrast ratios, touch target sizes, color-blind simulations — spotted before a single line of code gets written.</p>
+            <ul class="feature-tags" aria-label="Included features">
+              <li class="tag">Figma plugin integration</li>
+              <li class="tag">Real-time contrast checker</li>
+              <li class="tag">Color vision deficiency preview modes</li>
+            </ul>
+          </article>
+
+          <!-- Card 2: Developers -->
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="7 6 2 11 7 16"/>
+                <polyline points="15 6 20 11 15 16"/>
+                <line x1="12" y1="4" x2="10" y2="18"/>
+              </svg>
+            </div>
+            <h3>Shift accessibility left</h3>
+            <p>AccessLens integrates with your CI/CD pipeline, flagging WCAG violations at the PR stage. Every issue links directly to the relevant code, the failing element, and the fix.</p>
+            <ul class="feature-tags" aria-label="Included features">
+              <li class="tag">GitHub &amp; GitLab CI integration</li>
+              <li class="tag">Code-level issue highlighting</li>
+              <li class="tag">WCAG 2.1 / 2.2 reference per issue</li>
+            </ul>
+          </article>
+
+          <!-- Card 3: Product Managers -->
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="12" width="4" height="8" rx="1"/>
+                <rect x="9" y="7" width="4" height="13" rx="1"/>
+                <rect x="16" y="3" width="4" height="17" rx="1"/>
+              </svg>
+            </div>
+            <h3>Track what you can't ignore</h3>
+            <p>Turn accessibility from a gut feeling into a metric. Monitor your compliance score over time, generate audit reports for stakeholders, and prioritize the issues that affect the most users.</p>
+            <ul class="feature-tags" aria-label="Included features">
+              <li class="tag">Compliance score dashboard</li>
+              <li class="tag">Exportable audit reports</li>
+              <li class="tag">Issue severity &amp; impact rankings</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+
+        <header class="section-header">
+          <span class="eyebrow">Simple by design</span>
+          <h2 id="how-heading">From setup to scan in minutes.</h2>
+        </header>
+
+        <ol class="steps-grid" aria-label="How AccessLens works">
+          <li class="step">
+            <div class="step-num" aria-hidden="true">1</div>
+            <p class="step-label">Connect</p>
+            <p>Link your codebase, Figma workspace, or live URL. Setup takes under five minutes — no complex config required.</p>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">2</div>
+            <p class="step-label">Scan</p>
+            <p>AccessLens runs a full accessibility audit across your product. Every issue is categorized by severity, role, and WCAG criterion.</p>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">3</div>
+            <p class="step-label">Fix</p>
+            <p>Your team gets a clear, prioritized action list. Designers, developers, and PMs each see the issues that are theirs to solve.</p>
+          </li>
+        </ol>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+
+        <header class="section-header">
+          <span class="eyebrow">What teams are saying</span>
+          <h2 id="testimonials-heading">Built for the whole team. Loved by each one.</h2>
+        </header>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card">
+            <div class="quote-mark" aria-hidden="true">"</div>
+            <blockquote cite="#">
+              AccessLens made accessibility a team sport for the first time. Our designers are catching contrast issues in Figma before we even open a ticket.
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" style="background:#6a4be8;" aria-hidden="true">MT</div>
+              <div>
+                <p class="author-name">Maya T.</p>
+                <p class="author-role">Senior Product Designer, Brindlewick</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="quote-mark" aria-hidden="true">"</div>
+            <blockquote cite="#">
+              I used to dread the accessibility audit at the end of every sprint. Now it's just part of the pipeline. Issues barely make it to staging.
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" style="background:#1a6bff;" aria-hidden="true">DP</div>
+              <div>
+                <p class="author-name">Deon P.</p>
+                <p class="author-role">Frontend Engineer, Quillhaven</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="quote-mark" aria-hidden="true">"</div>
+            <blockquote cite="#">
+              Finally a tool I can use in a client report. The compliance score dashboard is the clearest way I've found to show accessibility progress over time.
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" style="background:#00d4a8;color:#0d0f12;" aria-hidden="true">RS</div>
+              <div>
+                <p class="author-name">Rachel S.</p>
+                <p class="author-role">Digital PM, Moonbarrow Agency</p>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+
+        <header class="section-header">
+          <span class="eyebrow">Simple, transparent pricing</span>
+          <h2 id="pricing-heading">The right plan for where your team is today.</h2>
+          <p>Start free. Scale when you're ready. Enterprise options available for teams with complex needs.</p>
+        </header>
+
+        <div class="pricing-grid">
+
+          <!-- Tier 1: Perceivable -->
+          <article class="pricing-card" aria-labelledby="plan-perceivable">
+            <p class="plan-name" id="plan-perceivable">Perceivable</p>
+            <p class="plan-tagline">For individuals and anyone just getting started</p>
+            <p class="plan-price">Free <span>forever</span></p>
+            <p class="plan-billing">&nbsp;</p>
+            <a href="#" class="plan-cta plan-cta-secondary" aria-label="Get started with Perceivable plan for free">Get started free</a>
+            <div class="plan-divider" aria-hidden="true"></div>
+            <ul class="plan-features" aria-label="Perceivable plan features">
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>1 project</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Up to 50 pages scanned / month</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>WCAG 2.1 Level A checks</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Basic contrast &amp; alt-text auditing</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Issue summary reports</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Community support</li>
+            </ul>
+          </article>
+
+          <!-- Tier 2: Operable -->
+          <article class="pricing-card" aria-labelledby="plan-operable">
+            <p class="plan-name" id="plan-operable">Operable</p>
+            <p class="plan-tagline">For in-house marketing teams managing a single site</p>
+            <p class="plan-price">$29 <span>/ mo</span></p>
+            <p class="plan-billing">Billed annually · $39 month-to-month</p>
+            <a href="#" class="plan-cta plan-cta-secondary" aria-label="Start 14-day free trial of Operable plan">Start 14-day free trial</a>
+            <div class="plan-divider" aria-hidden="true"></div>
+            <ul class="plan-features" aria-label="Operable plan features">
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>1 project, unlimited pages</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Full WCAG 2.1 Level A &amp; AA checks</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Keyboard nav &amp; focus order auditing</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Interactive element checks</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Scheduled automatic scans</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Basic compliance dashboard</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Email support</li>
+            </ul>
+          </article>
+
+          <!-- Tier 3: Understandable -->
+          <article class="pricing-card featured" aria-labelledby="plan-understandable">
+            <div class="badge-popular" aria-label="Most popular plan">Most popular</div>
+            <p class="plan-name" id="plan-understandable">Understandable</p>
+            <p class="plan-tagline">For teams managing multiple sites or languages</p>
+            <p class="plan-price">$79 <span>/ mo</span></p>
+            <p class="plan-billing">Billed annually · $99 month-to-month</p>
+            <a href="#" class="plan-cta plan-cta-primary" aria-label="Start 14-day free trial of Understandable plan">Start 14-day free trial</a>
+            <div class="plan-divider" aria-hidden="true"></div>
+            <ul class="plan-features" aria-label="Understandable plan features">
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Up to 10 projects</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Full WCAG 2.1 &amp; 2.2 (A, AA &amp; AAA)</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Multi-language &amp; locale-aware auditing</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Readability &amp; plain language scoring</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Error message &amp; form analysis</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Exportable PDF &amp; CSV reports</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Compliance score trend history</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Priority email support</li>
+            </ul>
+          </article>
+
+          <!-- Tier 4: Robust -->
+          <article class="pricing-card" aria-labelledby="plan-robust">
+            <p class="plan-name" id="plan-robust">Robust</p>
+            <p class="plan-tagline">For agencies, platforms, and regulated industries</p>
+            <p class="plan-price" style="font-size:1.3rem;padding-top:6px;">Contact us</p>
+            <p class="plan-billing">Custom pricing for your team</p>
+            <a href="#" class="plan-cta plan-cta-secondary" aria-label="Talk to sales about the Robust enterprise plan">Talk to sales</a>
+            <div class="plan-divider" aria-hidden="true"></div>
+            <ul class="plan-features" aria-label="Robust plan features">
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Unlimited projects</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Multi-team workspace management</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Custom audit rules &amp; rulesets</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>CI/CD pipeline integration</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>SSO &amp; advanced permissions</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>SLA-backed uptime guarantee</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Dedicated success manager</li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 9 9" fill="none"><polyline points="1.5 4.5 3.5 6.5 7.5 2.5" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>White-label reporting &amp; full API</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta" aria-labelledby="final-cta-heading">
+      <div class="container">
+        <h2 id="final-cta-heading">
+          Accessibility isn't a checklist.<br>
+          It's a practice.
+        </h2>
+        <p>Start building products that work for everyone — without slowing your team down.</p>
+        <div class="final-cta-actions">
+          <a href="#" class="btn btn-primary btn-lg" style="background:#fff;color:#1559d6;">Get started free</a>
+          <a href="#" class="cta-demo-link" aria-label="Book a demo of AccessLens">
+            Book a demo
+            <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+              <path d="M6.5 2l4.5 4.5-4.5 4.5M2 6.5h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ──────────────────────────────────────── -->
+  <footer class="site-footer" role="contentinfo" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" aria-label="AccessLens home">
+            <div class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="8" cy="8" r="4" stroke="white" stroke-width="1.5"/>
+                <line x1="8" y1="2" x2="8" y2="0" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="8" y1="16" x2="8" y2="14" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="14" y1="8" x2="16" y2="8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="0" y1="8" x2="2" y2="8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            AccessLens
+          </a>
+          <p class="footer-tagline">See what your users see. All of them.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Product links">
+          <h4>Product</h4>
+          <ul role="list">
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Resources links">
+          <h4>Resources</h4>
+          <ul role="list">
+            <li><a href="#" id="docs">Docs</a></li>
+            <li><a href="#">WCAG Reference</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Company links">
+          <h4>Company</h4>
+          <ul role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-wrap">
+          <p class="footer-legal">© 2026 AccessLens. All rights reserved.</p>
+          <p class="footer-note"><strong>Concept project.</strong> AccessLens is a fictional product created for a design portfolio. All company names, statistics, testimonials and pricing are invented.</p>
+        </div>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="AccessLens on GitHub">
+            <svg viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M7.5 0C3.36 0 0 3.36 0 7.5c0 3.31 2.15 6.12 5.13 7.12.38.07.52-.16.52-.36v-1.27c-2.1.46-2.54-.9-2.54-.9-.34-.87-.84-1.1-.84-1.1-.69-.47.05-.46.05-.46.76.05 1.16.78 1.16.78.67 1.15 1.76.82 2.19.63.07-.49.26-.82.48-1.01-1.67-.19-3.43-.84-3.43-3.72 0-.82.29-1.49.78-2.02-.08-.19-.34-.96.07-2 0 0 .64-.2 2.09.78A7.3 7.3 0 017.5 3.8c.65 0 1.3.09 1.91.26 1.45-.98 2.09-.78 2.09-.78.41 1.04.15 1.81.07 2 .49.53.78 1.2.78 2.02 0 2.89-1.76 3.53-3.44 3.71.27.23.51.69.51 1.39v2.06c0 .2.14.43.52.36A7.503 7.503 0 0015 7.5C15 3.36 11.64 0 7.5 0z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="AccessLens on LinkedIn">
+            <svg viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M2.07 0C.93 0 0 .93 0 2.07c0 1.14.93 2.07 2.07 2.07 1.14 0 2.07-.93 2.07-2.07C4.14.93 3.21 0 2.07 0zM.21 5.36h3.72v9.43H.21V5.36zm5.79 0h3.56v1.29h.05c.5-.94 1.71-1.93 3.52-1.93C16.14 4.72 17 6.72 17 9.78v5.01h-3.71v-4.44c0-1.06-.02-2.42-1.47-2.42-1.47 0-1.7 1.15-1.7 2.33v4.53H6.0V5.36z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="AccessLens on X (formerly Twitter)">
+            <svg viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M8.68 6.37L13.72 0h-1.2L8.13 5.52 4.64 0H.57l5.3 7.72L.57 14.5h1.2l4.63-5.39 3.7 5.39h4.07L8.68 6.37zm-1.64 1.9l-.54-.77-4.27-6.1h1.84l3.45 4.94.54.77 4.49 6.42H10.7L7.04 8.27z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>

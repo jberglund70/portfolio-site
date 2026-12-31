@@ -1,0 +1,14 @@
+# System and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Source and archive files that don't belong on the site
+*.zip
+*.psd
+*.ai
+*.indd
+
+# Secrets
+.env

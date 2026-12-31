@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julie “Jules” Berglund — Front-end developer &amp; graphic designer</title>
+  <meta name="description" content="Portfolio of Julie “Jules” Berglund: a front-end developer with three decades of visual design experience, building responsive, accessible, standards-driven websites." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    /* Apply the saved or system theme before first paint (no light flash). Key matches js/main.js. */
+    try { var t = localStorage.getItem('jb-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">Julie “Jules” Berglund</a>
+    <nav class="nav" aria-label="Main">
+      <a href="portfolio.html">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M13.5 9.5A6 6 0 016.5 2.5a6 6 0 100 11 6 6 0 007-4z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><line x1="8" y1="1" x2="8" y2="3"/><line x1="8" y1="13" x2="8" y2="15"/><line x1="1" y1="8" x2="3" y2="8"/><line x1="13" y1="8" x2="15" y2="8"/><line x1="3.05" y1="3.05" x2="4.46" y2="4.46"/><line x1="11.54" y1="11.54" x2="12.95" y2="12.95"/><line x1="12.95" y1="3.05" x2="11.54" y2="4.46"/><line x1="4.46" y1="11.54" x2="3.05" y2="12.95"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero has-glow" aria-labelledby="hero-title">
+      <p class="eyebrow">Front-end developer · Graphic designer</p>
+      <h1 id="hero-title">Interfaces built on thirty years of visual design.</h1>
+      <p class="lede">I build responsive, user-focused websites with clean, maintainable, standards-driven code, and I design the brand, print and email work around them.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="portfolio.html">See selected work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+
+      <article class="feature">
+        <div class="feature-media">
+          <img src="img/accesslens-hero.jpg" alt="AccessLens landing page in dark mode: the headline &ldquo;See what your users see. All of them.&rdquo; beside a browser mockup with accessibility issue callouts." width="1446" height="815">
+        </div>
+        <div class="feature-body">
+          <p class="eyebrow">Featured case study · Concept</p>
+          <h3>AccessLens</h3>
+          <p class="desc">A fictional accessibility-auditing tool, built as a landing page that has to pass its own standards: measured contrast in light and dark themes, a skip link, reduced-motion support and no overflow from 320px up.</p>
+          <!-- Assumes the AccessLens site lives in an "accesslens" folder next to this one; adjust the path if not. -->
+          <a class="text-link" href="accesslens/about.html">Read the case study <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <ul class="tile-row" role="list">
+        <li>
+          <a class="tile" href="portfolio.html?cat=web">
+            <img class="tile-img" src="img/tile-web.jpg" alt="Two screens from a manufacturer website redesign: a homepage with a navigation menu and an orange product hero, and an interior page about medical equipment." width="650" height="500" loading="lazy">
+            <span class="label">Web &amp; app design <span aria-hidden="true">→</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="tile" href="portfolio.html?cat=print">
+            <img class="tile-img" src="img/tile-print.jpg" alt="A double-sided photography business card: a great blue heron on one side, a strip of six landscape photos with the name J Berglund Photography on the other." width="650" height="500" loading="lazy">
+            <span class="label">Print &amp; packaging <span aria-hidden="true">→</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="tile" href="portfolio.html?cat=email">
+            <img class="tile-img" src="img/tile-email.jpg" alt="A marketing email for a craft retailer, shown with its web banner and a square promo ad: a pillow-kit sale hero, product blocks and a shop-by-department grid." width="650" height="500" loading="lazy">
+            <span class="label">Marketing email design <span aria-hidden="true">→</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="tile" href="portfolio.html?cat=photo">
+            <img class="tile-img" src="img/tile-photo.jpg" alt="A wide twilight photograph of a calm lake with a small dock, bare trees and their reflections under a deep blue sky." width="1182" height="473" loading="lazy">
+            <span class="label">Photography <span aria-hidden="true">→</span></span>
+          </a>
+        </li>
+      </ul>
+      <p style="margin-top:28px"><a class="text-link" href="portfolio.html">Browse the full portfolio <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">About</h2>
+        <p>I’ve worked in in-house marketing departments, a small agency and as a freelancer, across packaging, websites, email and brand compliance. I’ve also onboarded new teammates and contractors on brand and web standards.</p>
+        <p>The through-line is design that works: type, color and code that hold up for every visitor.</p>
+      </div>
+      <div class="skills">
+        <div><h3>Build</h3><p>HTML · CSS · Flexbox · React.js · WordPress (Avada) · Salesforce Marketing Cloud · Magento · Drupal · HubSpot</p></div>
+        <div><h3>Design</h3><p>Adobe Creative Suite · packaging · email · brand systems · photography</p></div>
+        <div><h3>Measure</h3><p>Google Analytics (GA4) · SEMrush site audits · WCAG contrast checks</p></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s talk.</h2>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/julieberglund">Message me on LinkedIn <span aria-hidden="true">→</span></a>
+        <a href="https://github.com/jberglund70">GitHub</a>
+        <a href="https://codepen.io/jberglund70">CodePen</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">© 2026 Julie Berglund. All rights reserved.</footer>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About this project — AccessLens, a concept landing page by Jules Berglund</title>
+  <meta name="description" content="A case study of AccessLens, a fictional accessibility-auditing product designed and built by Jules Berglund as a portfolio concept, with help from Claude." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <script>
+    /* Set the saved/system theme before first paint to avoid a light flash. Keep in sync with js/main.js. */
+    try { var t = localStorage.getItem('al-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body class="about-page">
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ── HEADER: same design and logo as the landing page; byline replaces the nav links ── -->
+  <header class="site-header" role="banner">
+    <div class="site-nav">
+      <div class="container nav-inner">
+
+        <a href="index.html" class="nav-logo" aria-label="AccessLens concept landing page">
+          <div class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="8" cy="8" r="4" stroke="white" stroke-width="1.5"/>
+              <line x1="8" y1="2" x2="8" y2="0" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="8" y1="16" x2="8" y2="14" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="14" y1="8" x2="16" y2="8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="0" y1="8" x2="2" y2="8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          AccessLens
+        </a>
+
+        <p class="nav-byline">A Concept Landing Page <span>by Jules Berglund</span></p>
+
+        <button class="theme-toggle" aria-label="Switch to dark mode" id="theme-toggle">
+          <svg class="icon-moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M13.5 9.5A6 6 0 016.5 2.5a6 6 0 100 11 6 6 0 007-4z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <circle cx="8" cy="8" r="3"/>
+            <line x1="8" y1="1" x2="8" y2="3"/>
+            <line x1="8" y1="13" x2="8" y2="15"/>
+            <line x1="1" y1="8" x2="3" y2="8"/>
+            <line x1="13" y1="8" x2="15" y2="8"/>
+            <line x1="3.05" y1="3.05" x2="4.46" y2="4.46"/>
+            <line x1="11.54" y1="11.54" x2="12.95" y2="12.95"/>
+            <line x1="12.95" y1="3.05" x2="11.54" y2="4.46"/>
+            <line x1="4.46" y1="11.54" x2="3.05" y2="12.95"/>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ── INTRO ── -->
+    <section class="about-hero" aria-labelledby="about-title">
+      <div class="container about-wrap">
+        <p class="eyebrow">Case study</p>
+        <h1 id="about-title">Building AccessLens</h1>
+        <p class="about-lede">A concept landing page for a fictional accessibility-auditing tool, designed and built to practice what the product preaches.</p>
+        <p class="about-byline-inline">A Concept Landing Page by Jules Berglund</p>
+
+        <dl class="about-meta">
+          <div><dt>Role</dt><dd>Design and front-end development</dd></div>
+          <div><dt>Built with</dt><dd>HTML, CSS and JavaScript</dd></div>
+          <div><dt>Collaborator</dt><dd>Claude, an AI assistant</dd></div>
+        </dl>
+
+        <a class="btn btn-primary about-cta" href="index.html">View the concept page <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <div class="container about-wrap about-body">
+
+      <section aria-labelledby="s-overview">
+        <h2 id="s-overview">Overview</h2>
+        <p>AccessLens is a fictional accessibility-auditing tool that I designed and built as a portfolio piece: a marketing landing page for a product that helps product managers, designers and developers catch accessibility problems before users do.</p>
+        <p>I chose accessibility on purpose. I wanted the page to <em>be</em> the proof of the pitch, so every decision about layout, color, motion and code had to hold up against the same WCAG standards the product claims to check. The tagline, “See what your users see. All of them,” set the tone for the whole project.</p>
+      </section>
+
+      <section aria-labelledby="s-brief">
+        <h2 id="s-brief">The brief</h2>
+        <p>I set myself a clear brief: a clean, minimal landing page in the spirit of Linear and Vercel, aimed at product managers, designers and developers, built around one idea: make accessibility everyone’s job, not just an afterthought.</p>
+        <p>The page covers ten sections, from a hero with an animated scan to features, how it works, testimonials and pricing. I built it in plain HTML, CSS and JavaScript with flexbox and grid, with no framework, so that every accessibility choice stays visible in the code.</p>
+      </section>
+
+      <section aria-labelledby="s-pricing">
+        <h2 id="s-pricing">Pricing tiers named for the WCAG principles</h2>
+        <p>The four WCAG principles, Perceivable, Operable, Understandable and Robust, became the four pricing tiers, so the pricing table teaches the standard while it sells the product.</p>
+        <ul class="tier-grid" role="list">
+          <li class="tier-card">
+            <h3>Perceivable</h3>
+            <p class="tier-price">Free</p>
+            <p>Base tools to meet the bare minimum of the guidelines.</p>
+          </li>
+          <li class="tier-card">
+            <h3>Operable</h3>
+            <p class="tier-price">$29/mo</p>
+            <p>In-house marketing team managing a single site.</p>
+          </li>
+          <li class="tier-card">
+            <h3>Understandable</h3>
+            <p class="tier-price">$79/mo</p>
+            <p>Teams with multiple sites or multi-language sites. “Most popular.”</p>
+          </li>
+          <li class="tier-card">
+            <h3>Robust</h3>
+            <p class="tier-price">Contact for pricing</p>
+            <p>Enterprise, delivered as SaaS.</p>
+          </li>
+        </ul>
+        <p>The naming also sets up the upgrade path. Each step up widens what a team can cover, from one site to many, and from basic checks to an organization-wide program.</p>
+      </section>
+
+      <section aria-labelledby="s-scan">
+        <h2 id="s-scan">The scan animation</h2>
+        <p>The hero shows a page being scanned: a beam sweeps across a mock interface and flags issues as it passes. My first version had the timing wrong. The markers popped in before the beam reached them and vanished while it was still passing over.</p>
+        <p>I fixed it by putting the beam, the markers and the floating issue cards on one shared 4.2-second cycle, with each marker’s keyframes locked to the moment the beam arrives. I checked it frame by frame, and each finding now appears only after the beam crosses it.</p>
+        <p>Motion is optional. For visitors who prefer reduced motion, the beam is hidden and the scene shows its finished state, with the markers and cards in place, so nothing is lost.</p>
+      </section>
+
+      <section aria-labelledby="s-contrast">
+        <h2 id="s-contrast">Auditing my own contrast</h2>
+        <p>When I reviewed the page I noticed that some secondary text looked too light in light mode and too dark in dark mode. I measured it against WCAG 1.4.3 instead of trusting my eye, and the numbers confirmed it: the muted text failed the 4.5:1 minimum for AA in both themes.</p>
+        <div class="contrast-grid">
+          <figure class="contrast-card">
+            <figcaption>Light mode</figcaption>
+            <p class="contrast-nums"><span class="was">3.14:1</span> <span aria-hidden="true">→</span><span class="sr-only"> improved to </span> <span class="now">5.7:1</span></p>
+            <p class="contrast-note">Muted text on the page background, now #596273.</p>
+          </figure>
+          <figure class="contrast-card">
+            <figcaption>Dark mode</figcaption>
+            <p class="contrast-nums"><span class="was">3.02:1</span> <span aria-hidden="true">→</span><span class="sr-only"> improved to </span> <span class="now">8.3:1</span></p>
+            <p class="contrast-note">Muted text on the page background, now #a3acbd.</p>
+          </figure>
+        </div>
+        <p>The audit turned up more than the headings I’d spotted. I also fixed white text on the teal avatar, the orange and red issue markers, the blue button in dark mode, the small eyebrow labels, the purple avatar, the text on the final call-to-action button, and the skip-link pill. I moved the colors into shared tokens (<code>--ink-muted</code>, <code>--accent-text</code>, <code>--btn-bg</code>), so one value now controls each in both themes.</p>
+      </section>
+
+      <section aria-labelledby="s-themes">
+        <h2 id="s-themes">Light and dark themes</h2>
+        <p>The page ships with a light and a dark theme that visitors can toggle. It starts from the saved choice, falls back to the visitor’s system setting, and remembers the choice for next time. A small script in the page head applies the theme before the first paint, so dark-mode visitors never see a light flash.</p>
+        <p>Each theme is a set of color tokens in CSS, so components never hard-code a color. That made the contrast fixes quick to apply, and each fix was checked in both themes.</p>
+      </section>
+
+      <section aria-labelledby="s-build">
+        <h2 id="s-build">Building and testing</h2>
+        <p>I built accessibility in from the start: semantic landmarks, a skip link, ARIA labels, decorative elements hidden from screen readers, and <code>prefers-reduced-motion</code> support. Then I tested in a real browser and kept fixing what the tests turned up.</p>
+        <ul class="about-list">
+          <li><strong>Sticky navigation.</strong> The nav wasn’t actually pinned. It was sticky inside a header that was only as tall as the nav itself. Making the whole header sticky fixed it, and I added scroll padding so anchor links land clear of it.</li>
+          <li><strong>Skip link.</strong> It first covered the logo. It now sits just below the nav and accounts for the notice bar above it.</li>
+          <li><strong>Responsive layout.</strong> With the real fonts loaded, the headline wrapped to five lines and the page overflowed sideways on tablets and phones. I resized the headline and collapsed the nav earlier. There is no horizontal overflow from 320px to 1440px.</li>
+          <li><strong>Concept labeling.</strong> A notice bar and a “Concept” tag next to the logo, plus a footer note, make it plain that the product, companies, statistics and testimonials are all invented.</li>
+        </ul>
+        <p>Finally, I split the prototype into separate HTML, CSS and JavaScript files and re-ran the same checks to confirm nothing changed.</p>
+      </section>
+
+      <section aria-labelledby="s-claude">
+        <h2 id="s-claude">How I worked with Claude</h2>
+        <p>I built AccessLens in collaboration with Claude, Anthropic’s AI assistant, and I’d rather show how than hide it. I brought the starting idea, that accessibility should be everyone’s job. Claude helped me turn it into a product concept, brainstorm taglines and page structure, draft the copy for all ten sections, and write the first pass of the code. It also ran the initial accessibility testing: measuring contrast ratios and checking the layout in a browser at ten screen widths.</p>
+        <p>The direction stayed mine. I chose the tagline and the WCAG-named pricing tiers, and I decided how the hero should look. I spotted the contrast problems and the missing skip link, and I set the mobile spacing down to the pixel. I reviewed every change in the browser myself, and I made the call to label the project clearly as a concept.</p>
+        <p>The workflow was iterative. Claude proposed options, I chose and refined, and we repeated until it was right. It saved me hours of troubleshooting layouts and fine-tuning code, which left more of my time for design decisions. I still plan to add a screen-reader pass and an automated audit, since a human check matters most here.</p>
+        <p class="about-disclosure">This case study was also drafted with Claude and edited by me.</p>
+      </section>
+
+      <section aria-labelledby="s-next">
+        <h2 id="s-next">What I learned and what’s next</h2>
+        <p>The biggest lesson was to measure instead of assuming. Several of my best fixes came from running the numbers or testing in a real browser, not from looking at the design.</p>
+        <p>Next, I plan to run an automated audit (axe or Lighthouse) and a pass with a real screen reader before calling the page finished, add a favicon and social-sharing tags, and replace the placeholder links with real destinations.</p>
+        <a class="btn btn-primary about-cta" href="index.html">Back to the concept page <span aria-hidden="true">→</span></a>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer about-footer" role="contentinfo" aria-label="Site footer">
+    <div class="container about-wrap">
+      <p class="footer-note"><strong>Concept project.</strong> AccessLens is a fictional product created for a design portfolio. All company names, statistics, testimonials and pricing are invented.</p>
+      <p class="footer-legal">© 2026 Jules Berglund</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+---
+# Runs on the server when you click "Deploy HEAD Commit" in cPanel.
+# DEPLOYPATH is where the site is copied. It starts on a test folder;
+# change it to the document root of resume.julieberglund.com to go live.
+# List new top-level files and folders by name. Never use * here:
+# it could copy the .git folder onto the public site.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/berglund/public_html/resume
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -R index.html portfolio.html css js img accesslens $DEPLOYPATH
