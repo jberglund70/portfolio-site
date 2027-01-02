@@ -57,11 +57,9 @@ if (viewer && viewer.showModal) {
     [index - 1, index + 1].forEach((n) => { new Image().src = links[(n + links.length) % links.length].href; }); // preload neighbors
   };
 
-  document.querySelectorAll('.work-link').forEach((link) => link.addEventListener('click', (e) => {
-    if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let "open in new tab" work
+  document.querySelectorAll('.work-link:not([data-page])').forEach((link) => link.addEventListener('click', (e) => {    if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let "open in new tab" work
     e.preventDefault();
-    links = [...document.querySelectorAll('.gallery li:not([hidden]) .work-link')];
-    show(links.indexOf(link));
+    links = [...document.querySelectorAll('.gallery li:not([hidden]) .work-link:not([data-page])')];    show(links.indexOf(link));
     viewer.showModal();
   }));
 

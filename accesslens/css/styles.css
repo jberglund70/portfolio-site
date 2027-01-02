@@ -1247,7 +1247,6 @@ blockquote {
 }
 
 
-
 @media (max-width: 520px) {
   .nav-cta .btn-primary { display: none; }   /* the hero CTA is right below */
   .nav-logo { font-size: 1.05rem; }
