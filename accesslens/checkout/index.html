@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote down payment | AccessLens</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="notice-bar" role="region" aria-label="Concept project notice">
+  <strong>Concept project:</strong> AccessLens is a fictional product made for my design portfolio.
+  <a href="https://resume.julieberglund.com/accesslens/about.html">About this project</a>
+</div>
+
+<header class="site-nav">
+  <div class="container nav-inner">
+    <div class="nav-brand">
+      <a class="nav-logo" href="https://resume.julieberglund.com/accesslens/index.html" aria-label="AccessLens home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="8" cy="8" r="4"/>
+            <path d="M8 2V0M8 16v-2M14 8h2M0 8h2"/>
+          </svg>
+        </span>
+        AccessLens
+      </a>
+      <span class="concept-tag">Concept</span>
+    </div>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links" role="list">
+        <li><a href="https://resume.julieberglund.com/accesslens/index.html#features">Features</a></li>
+        <li><a href="https://resume.julieberglund.com/accesslens/index.html#how-it-works">How It Works</a></li>
+        <li><a href="https://resume.julieberglund.com/accesslens/index.html#pricing">Pricing</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
+      <svg class="icon-moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M13.8 9.6A6 6 0 1 1 6.4 2.2a4.8 4.8 0 0 0 7.4 7.4z"/>
+      </svg>
+      <svg class="icon-sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+        <circle cx="8" cy="8" r="3"/>
+        <path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.5 1.5M11.5 11.5L13 13M13 3l-1.5 1.5M4.5 11.5L3 13"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="container intro">
+    <h1>Quote down payment</h1>
+    <p>Pay part of your quote to start setup on the Robust plan. We'll scan the form for mistakes before anything is charged.</p>
+  </div>
+
+  <div class="container page">
+  <form class="panel" id="payment-form">
+    <div class="chrome">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <!-- One bar per field, filled in by script.js -->
+      <span class="bars" id="bars" aria-hidden="true"></span>
+      <span class="progress" id="progress">10 fields to complete</span>
+    </div>
+
+    <!-- Scan results, filled in by script.js after a failed scan -->
+    <div class="results" id="results" hidden>
+      <h2 id="results-heading" tabindex="-1"></h2>
+      <ul id="results-list"></ul>
+    </div>
+
+    <p class="demo">This is a demo. Nothing is sent, saved or charged, so please don't enter a real card.
+      <button type="button" class="link" id="fill-sample">Fill in sample details</button>
+    </p>
+
+    <section class="group" aria-labelledby="card-heading">
+      <div class="heading">
+        <h2 id="card-heading">Credit card</h2>
+        <button type="button" class="info" popovertarget="tip-card" aria-label="About credit card details">?</button>
+        <div class="tip" id="tip-card" popover>We accept Visa, Mastercard, American Express and Discover. The card is charged once, for the amount you choose.</div>
+      </div>
+      <div class="fields">
+        <div class="field">
+          <label for="card-number">Card number</label>
+          <div class="with-note">
+            <input id="card-number" name="card-number" inputmode="numeric" autocomplete="cc-number" required>
+            <span class="card-type" id="card-type" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="field half">
+          <label for="expiry">Expires (MM / YY)</label>
+          <input id="expiry" name="expiry" inputmode="numeric" autocomplete="cc-exp" required>
+        </div>
+        <div class="field half">
+          <div class="label-row">
+            <label for="security-code">Security code</label>
+            <button type="button" class="info" popovertarget="tip-code" aria-label="Where to find the security code">?</button>
+            <div class="tip" id="tip-code" popover>Three digits on the back of most cards. On American Express, it's the four digits on the front.</div>
+          </div>
+          <input id="security-code" name="security-code" inputmode="numeric" autocomplete="cc-csc" maxlength="4" required>
+        </div>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="contact-heading">
+      <div class="heading">
+        <h2 id="contact-heading">Billing contact</h2>
+        <button type="button" class="info" popovertarget="tip-contact" aria-label="About the billing contact">?</button>
+        <div class="tip" id="tip-contact" popover>We send the receipt here. We only call if there is a problem with the payment.</div>
+      </div>
+      <div class="fields">
+        <div class="field">
+          <label for="full-name">Full name, as shown on the card</label>
+          <input id="full-name" name="full-name" autocomplete="cc-name" required>
+        </div>
+        <div class="field half">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field half">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel-national" required>
+        </div>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="address-heading">
+      <div class="heading">
+        <h2 id="address-heading">Billing address</h2>
+        <button type="button" class="info" popovertarget="tip-address" aria-label="About the billing address">?</button>
+        <div class="tip" id="tip-address" popover>Use the address on your card statement. It can be different from your office address.</div>
+      </div>
+      <div class="fields">
+        <div class="field">
+          <label for="street">Street address</label>
+          <input id="street" name="street" autocomplete="billing street-address" required>
+        </div>
+        <div class="field half">
+          <label for="city">City</label>
+          <input id="city" name="city" autocomplete="billing address-level2" required>
+        </div>
+        <div class="field quarter">
+          <label for="state">State</label>
+          <input id="state" name="state" autocomplete="billing address-level1" maxlength="2" autocapitalize="characters" required>
+        </div>
+        <div class="field quarter">
+          <label for="zip">ZIP code</label>
+          <input id="zip" name="zip" inputmode="numeric" autocomplete="billing postal-code" maxlength="5" required>
+        </div>
+      </div>
+    </section>
+
+    <button class="pay" id="pay">Scan and pay $1,458</button>
+    <div class="beam" id="beam" aria-hidden="true"></div>
+  </form>
+
+  <section class="panel done" id="done" hidden>
+    <h2 id="done-heading" tabindex="-1">Scan passed. No issues found.</h2>
+    <p id="done-text"></p>
+    <button type="button" class="pay" id="restart">Start over</button>
+  </section>
+
+  <aside class="quote" aria-labelledby="quote-heading">
+    <div class="quote__inner">
+    <h2 id="quote-heading">Quote 2081</h2>
+    <p>Robust plan, billed annually</p>
+    <dl>
+      <div><dt>Robust plan, 12 months</dt><dd>$4,110</dd></div>
+      <div><dt>Onboarding and custom rules</dt><dd>$750</dd></div>
+      <div class="total"><dt>Total</dt><dd>$4,860</dd></div>
+    </dl>
+
+    <fieldset>
+      <legend>Pay today</legend>
+      <label><input type="radio" id="share-30" name="share" value="30" form="payment-form" checked> 30% <span>$1,458</span></label>
+      <label><input type="radio" id="share-50" name="share" value="50" form="payment-form"> 50% <span>$2,430</span></label>
+      <label><input type="radio" id="share-100" name="share" value="100" form="payment-form"> In full <span>$4,860</span></label>
+    </fieldset>
+
+    <p class="balance" id="balance" aria-live="polite">$3,402 is due when setup is finished.</p>
+    </div>
+  </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Concept project.</strong> AccessLens is a fictional product. The quote and prices are invented.</p>
+    <p>A Concept Checkout Page by Jules Berglund</p>
+  </div>
+</footer>
+
+</body>
+</html>
